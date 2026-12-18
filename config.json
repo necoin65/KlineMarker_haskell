@@ -1,0 +1,10 @@
+{
+  "listen_port": 8080,
+  "binance_api": "https://api.binance.com",
+  "max_requests_per_minute": 30,
+  "enable_whitelist": false,
+  "whitelist_ips": ["127.0.0.1", "::1"],
+  "default_interval": "1m",
+  "default_limit": 50,
+  "cleanup_interval_seconds": 600
+}
